@@ -24,6 +24,7 @@ httpx==0.28.1
 huggingface_hub==1.8.0
 humanfriendly==10.1
 idna==3.20
+iniconfig==2.1.0
 Jinja2==3.1.6
 loguru==0.7.3
 markdown-it-py==3.0.0
@@ -35,6 +36,7 @@ numpy==2.0.2
 onnxruntime==1.19.2
 packaging==26.3
 pillow==10.4.0
+pluggy==1.6.0
 protobuf==6.33.6
 py_rust_stemmers==0.1.5
 pydantic==2.13.5
@@ -42,6 +44,7 @@ pydantic-extra-types==2.11.1
 pydantic-settings==2.11.0
 pydantic_core==2.46.5
 Pygments==2.21.0
+pytest==8.4.2
 python-dotenv==1.2.1
 python-multipart==0.0.20
 PyYAML==6.0.3

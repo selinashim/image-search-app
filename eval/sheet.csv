@@ -1,0 +1,101 @@
+query,mode,rank,title,link,relevant
+a dog running on the beach,basic,1,Dog running on the beach,https://www.flickr.com/photos/14411181@N04/2362799849,1
+a dog running on the beach,basic,2,Dogs running on Baker beach,https://www.flickr.com/photos/32112542@N00/2237756384,1
+a dog running on the beach,basic,3,Awesome Dog Running at the Beach,https://www.flickr.com/photos/13595617@N00/10301453463,1
+a dog running on the beach,basic,4,Dogs running along a beach,https://www.flickr.com/photos/99923398@N00/40386224363,1
+a dog running on the beach,basic,5,"Lovely dog run at Pippi Beach, Yamba, NSW",https://www.flickr.com/photos/15923206@N00/3249503028,1
+a dog running on the beach,ai,1,Dog running on Warkworth Beach,https://www.flickr.com/photos/32109534@N02/53107141996,1
+a dog running on the beach,ai,2,Dog running on Warkworth Beach,https://www.flickr.com/photos/32109534@N02/53107651888,1
+a dog running on the beach,ai,3,Dogs running on the beach,https://www.flickr.com/photos/25888272@N00/16176420004,1
+a dog running on the beach,ai,4,Dog running on Warkworth Beach,https://www.flickr.com/photos/32109534@N02/53107353129,1
+a dog running on the beach,ai,5,"Dog running on Machrihanish Beach, 2018 Aug 01 -- photo 2",https://www.flickr.com/photos/32109534@N02/44722823621,1
+red car at night,basic,1,Red car at night...,https://www.flickr.com/photos/83415392@N00/304524825,1
+red car at night,basic,2,Car Lights at night,https://www.flickr.com/photos/34594568@N02/3645211170,0
+red car at night,basic,3,Rain on my wind shield,https://www.flickr.com/photos/85839074@N05/8438090470,0
+red car at night,basic,4,Classic Red Car,https://www.flickr.com/photos/87587434@N00/457834210,0
+red car at night,basic,5,"Paris, Notre Dame",https://www.flickr.com/photos/58514743@N07/25179249443,0
+red car at night,ai,1,Red car at night...,https://www.flickr.com/photos/83415392@N00/304524825,1
+red car at night,ai,2,portra 400VC,https://www.flickr.com/photos/76686348@N05/7159380667,0
+red car at night,ai,3,Red light district,https://www.flickr.com/photos/75443532@N08/10776749944,0
+red car at night,ai,4,Lonely Desert Road,https://www.flickr.com/photos/25659032@N07/9883819724,0
+red car at night,ai,5,'Twas The Night Before Christmas,https://www.flickr.com/photos/70994841@N07/11522987263,1
+person riding a bicycle in the rain,basic,1,Get home before it rains.,https://www.flickr.com/photos/62586117@N05/51554269340,0
+person riding a bicycle in the rain,basic,2,"Bike Salmon, BH E/B, near Cactus Jacks, in the Rain",https://www.flickr.com/photos/49622638@N00/6206237532,1
+person riding a bicycle in the rain,basic,3,A Curious Vehicle,https://www.flickr.com/photos/68634595@N00/158859058,1
+person riding a bicycle in the rain,basic,4,Critical Mass Post Rain,https://www.flickr.com/photos/26916671@N08/2546523015,0
+person riding a bicycle in the rain,basic,5,"east side of performance hall, bikes around town",https://www.flickr.com/photos/44853622@N06/36270929032,0
+person riding a bicycle in the rain,ai,1,"Bike Salmon, BH E/B, near Cactus Jacks, in the Rain",https://www.flickr.com/photos/49622638@N00/6206237532,1
+person riding a bicycle in the rain,ai,2,Critical Mass Post Rain,https://www.flickr.com/photos/26916671@N08/2546523015,0
+person riding a bicycle in the rain,ai,3,Crossing the Song Huong River,https://www.flickr.com/photos/49502985089@N01/330069037,0
+person riding a bicycle in the rain,ai,4,Get home before it rains.,https://www.flickr.com/photos/62586117@N05/51554269340,0
+person riding a bicycle in the rain,ai,5,"Mango - Passeig de Gràcia, Barcelona - Bicing",https://www.flickr.com/photos/39415781@N06/48154650487,0
+a bowl of fresh fruit,basic,1,566 | Trudy Levy | Antique Bowl with Fresh Fruit | Oil | 17x20,https://www.flickr.com/photos/23730371@N05/49395571913,1
+a bowl of fresh fruit,basic,2,My bowl of fresh fruit P1490547,https://www.flickr.com/photos/71256895@N00/5782199620,1
+a bowl of fresh fruit,basic,3,Bowl of fresh fruit P1630550,https://www.flickr.com/photos/71256895@N00/6730254739,1
+a bowl of fresh fruit,basic,4,My bowl of fresh fruit 269,https://www.flickr.com/photos/71256895@N00/4929371448,1
+a bowl of fresh fruit,basic,5,A bowl of fresh fruit for breakfast IMG_1600,https://www.flickr.com/photos/71256895@N00/7327459344,1
+a bowl of fresh fruit,ai,1,Breakfast!,https://www.flickr.com/photos/91782508@N05/9040091147,1
+a bowl of fresh fruit,ai,2,Fruit Bowl,https://www.flickr.com/photos/25128194@N02/4087276924,1
+a bowl of fresh fruit,ai,3,A bowl of fresh fruit for breakfast IMG_1600,https://www.flickr.com/photos/71256895@N00/7327459344,1
+a bowl of fresh fruit,ai,4,My bowl of fresh fruit 269,https://www.flickr.com/photos/71256895@N00/4929371448,1
+a bowl of fresh fruit,ai,5,My bowl of fresh fruit P1490547,https://www.flickr.com/photos/71256895@N00/5782199620,1
+snow covered mountain at sunrise,basic,1,Nepal - Sagamartha Trek - 096 - Gokyo and Ngozumpa Gl in sunrise,https://www.flickr.com/photos/56796376@N00/497676657,1
+snow covered mountain at sunrise,basic,2,Sunset at the top of Haleakala National Park,https://www.flickr.com/photos/24128704@N08/48950024916,0
+snow covered mountain at sunrise,basic,3,Yosemite Winter Sunrise,https://www.flickr.com/photos/76514641@N00/51850115313,1
+snow covered mountain at sunrise,basic,4,"Dawn, Ben Nevis, Scotland",https://www.flickr.com/photos/34823318@N06/3233788398,1
+snow covered mountain at sunrise,basic,5,McGee Creek Majesty,https://www.flickr.com/photos/82339538@N00/8140831189,1
+snow covered mountain at sunrise,ai,1,Hallett Peak from Dream Lake,https://www.flickr.com/photos/52086903@N07/6899710655,1
+snow covered mountain at sunrise,ai,2,France - First Lights are breaking on the Summits 04/23/2017 Explored,https://www.flickr.com/photos/123241605@N05/34042723672,1
+snow covered mountain at sunrise,ai,3,Winter evening at Komna,https://www.flickr.com/photos/54724696@N07/40430386504,0
+snow covered mountain at sunrise,ai,4,"Dawn, Ben Nevis, Scotland",https://www.flickr.com/photos/34823318@N06/3233788398,1
+snow covered mountain at sunrise,ai,5,"Sunrise, Perito Moreno National Park, Argentina",https://www.flickr.com/photos/61533954@N00/8826566714,1
+children playing in a park,basic,1,"Children playing in Freeway Park fountain, 1990",https://www.flickr.com/photos/24256351@N04/28292802035,1
+children playing in a park,basic,2,children playing in a park,https://www.flickr.com/photos/39814114@N08/4315531612,1
+children playing in a park,basic,3,Children playing at Greenwich Park 4,https://www.flickr.com/photos/36732262@N06/5453030069,1
+children playing in a park,basic,4,Children playing at Greenwich Park 6,https://www.flickr.com/photos/36732262@N06/5453639390,1
+children playing in a park,basic,5,Children playing at Greenwich Park 10,https://www.flickr.com/photos/36732262@N06/5452957683,1
+children playing in a park,ai,1,children playing in the park,https://www.flickr.com/photos/137014836@N05/22305532571,1
+children playing in a park,ai,2,children playing in the park,https://www.flickr.com/photos/137014836@N05/22268962626,1
+children playing in a park,ai,3,children playing in the park,https://www.flickr.com/photos/137014836@N05/22294972445,1
+children playing in a park,ai,4,children playing in the park,https://www.flickr.com/photos/137014836@N05/21672254724,1
+children playing in a park,ai,5,children playing in the park,https://www.flickr.com/photos/137014836@N05/22305555511,1
+a cat sleeping on a sofa,basic,1,Cat sleeping on the sofa,https://www.flickr.com/photos/43373862@N03/4639937700,1
+a cat sleeping on a sofa,basic,2,sleep formation,https://www.flickr.com/photos/92132559@N00/357476165,
+a cat sleeping on a sofa,basic,3,dog on treadmill,https://www.flickr.com/photos/29278394@N00/23844169,
+a cat sleeping on a sofa,basic,4,iPad stand,https://www.flickr.com/photos/28034678@N00/4490601295,
+a cat sleeping on a sofa,basic,5,Sleeping cat,https://www.flickr.com/photos/8414198@N04/14734160834,
+a cat sleeping on a sofa,ai,1,Oliver Sleeping on the Sofa,https://www.flickr.com/photos/7471115@N08/6006712341,
+a cat sleeping on a sofa,ai,2,Sleeping cat,https://www.flickr.com/photos/8414198@N04/14734160834,
+a cat sleeping on a sofa,ai,3,Now THIS is comfort!,https://www.flickr.com/photos/86013963@N00/3848170723,
+a cat sleeping on a sofa,ai,4,Hope you like my Garfield imitation!,https://www.flickr.com/photos/23566085@N00/6550254039,
+a cat sleeping on a sofa,ai,5,Office Manager - sleeping on the job,https://www.flickr.com/photos/23307937@N04/3621120854,
+city skyline at sunset,basic,1,City Skyline at Sunset - Melbourne - 20130702,https://www.flickr.com/photos/56279172@N04/9736661799,
+city skyline at sunset,basic,2,Denver city skyline at sunset,https://www.flickr.com/photos/23002449@N02/30237790374,
+city skyline at sunset,basic,3,New York City Skyline At Sunset,https://www.flickr.com/photos/69434422@N00/8525787367,
+city skyline at sunset,basic,4,A 3 minute apportunity - Melbourne City Skyline at sunset taken from Doncaster,https://www.flickr.com/photos/79382895@N08/8038770631,
+city skyline at sunset,basic,5,"Jersey city skyline, gorgeous sunset, from Hudson river boardwalk, downtown Manhattan, with helicopters or choppers flying overhead",https://www.flickr.com/photos/88273881@N00/23128412119,
+city skyline at sunset,ai,1,New York City Skyline At Sunset,https://www.flickr.com/photos/69434422@N00/8525787367,
+city skyline at sunset,ai,2,Melbourne city skyline after sunset from North Brighton Beach - dark,https://www.flickr.com/photos/10559879@N00/52432145672,
+city skyline at sunset,ai,3,Melbourne City skyline at sunset from Brighton Beach - wide,https://www.flickr.com/photos/10559879@N00/54066293458,
+city skyline at sunset,ai,4,Melbourne city skyline after sunset from North Brighton Beach,https://www.flickr.com/photos/10559879@N00/52432925539,
+city skyline at sunset,ai,5,Melbourne city skyline after sunset from North Brighton Beach - purple,https://www.flickr.com/photos/10559879@N00/52431078172,
+a woman reading a book,basic,1,art nouveau woman reading a book,https://www.flickr.com/photos/37078610@N00/7829152798,
+a woman reading a book,basic,2,One of this Summer's shots ' A woman reading a book on the go ' in #amman,https://www.flickr.com/photos/53763154@N04/9654896471,
+a woman reading a book,basic,3,Woman reading a book in bed,https://www.flickr.com/photos/95329455@N02/25641679840,
+a woman reading a book,basic,4,Woman reading a book outside,https://www.flickr.com/photos/95329455@N02/25806765812,
+a woman reading a book,basic,5,Smoking barefooted woman reading a book',https://www.flickr.com/photos/38891071@N00/15712865079,
+a woman reading a book,ai,1,Woman reads a book in a cozy setting by the window,https://www.flickr.com/photos/202846129@N03/54553284839,
+a woman reading a book,ai,2,Woman reading a book in bed,https://www.flickr.com/photos/95329455@N02/25641679840,
+a woman reading a book,ai,3,Elderly woman reading a book in her parlor,https://www.flickr.com/photos/95329455@N02/24959442359,
+a woman reading a book,ai,4,"Hunter Museum, M Hoffman, Young Woman Reading a Book 01",https://www.flickr.com/photos/77105404@N00/23549050028,
+a woman reading a book,ai,5,Middle-aged woman reading a book while relaxing in a cozy setting,https://www.flickr.com/photos/202846129@N03/54553343308,
+a plate of pasta,basic,1,Plated [MacroMondays] [Pasta],http://www.flickr.com/photos/26668694@N05/48665593396,
+a plate of pasta,basic,2,My First Plate of Pasta au Gratin,https://www.flickr.com/photos/15157510@N00/3222305025,
+a plate of pasta,basic,3,Plating the Pasta,https://www.flickr.com/photos/14991743@N00/129217913,
+a plate of pasta,basic,4,How can anyone be this skinny on three plates of pasta a night?,https://www.flickr.com/photos/30728830@N00/6036921724,
+a plate of pasta,basic,5,"Smorgasbord on plate. Homemade pastas, seared mahi mahi, steamed and sauteed Brussels sprout greens. #moreismore #igfood #igers #food #dinner #tomatoes #igdaily #chiles",https://www.flickr.com/photos/12955651@N07/10371077335,
+a plate of pasta,ai,1,Plated [MacroMondays] [Pasta],http://www.flickr.com/photos/26668694@N05/48665593396,
+a plate of pasta,ai,2,My First Plate of Pasta au Gratin,https://www.flickr.com/photos/15157510@N00/3222305025,
+a plate of pasta,ai,3,A plate of #pasta with spicy #pesto,https://www.flickr.com/photos/37145003@N06/16451694852,
+a plate of pasta,ai,4,Plate o' Pasta at Duran,https://www.flickr.com/photos/36521979990@N01/2156662473,
+a plate of pasta,ai,5,plate of pasta,https://www.flickr.com/photos/68265131@N00/2579067377,
